@@ -1,7 +1,7 @@
 ## Hi there 👋
 # Hi there 👋, I'm riyo
 
-I'm a **high school student** passionate about **coding, math, chess, and electronics**.  
+I'm a **student** passionate about **coding, math, chess, and electronics**.  
 I love building projects that combine learning with creativity — from Python games to Arduino experiments.
 
 ---
@@ -24,4 +24,3 @@ Here are some of my current projects:
 
 ---
 
-*"Code is like math in motion – logical, creative, and endless to explore."*
